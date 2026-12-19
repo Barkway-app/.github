@@ -1,46 +1,28 @@
 # Barkway
 
-**Smart, simple booking software built by groomers, for groomers.**
+**Dog grooming software, built with groomers.**
 
-Barkway is a specialist software platform for dog grooming businesses. It is designed to help groomers run a more organised, professional business with less admin and a better client experience.
+Barkway is dog grooming software for groomers working solo, from home or on the road, and for small salons. It's made by Barkway Ltd, a UK company based in Birmingham, and we launched on 30th September 2026.
 
-## What Barkway does
+Kate, a groomer and Barkway co-founder, has shaped it from the start, so it's built around real grooming days: bookings, pet records, deposits, reminders and invoices, with a booking link you can put in your Instagram bio.
 
-Barkway brings together the core tools grooming businesses rely on day to day, including:
+We keep pricing simple and fair:
 
-- Booking and appointment management
-- Client and pet records
-- Deposits, payments, and invoicing
-- Reminders and recalls
-- Reporting and business insights
-- Client self-service through the portal
+- All features on every plan
+- No per-user fees
+- No Barkway fees on card payments. Stripe's normal card fees still apply.
+- Your clients stay yours
 
-## Why Barkway exists
+You can try Barkway free for 30 days, with no card required. Plans start from £19 a month.
 
-Generic scheduling tools rarely fit grooming properly. Barkway is built around real grooming workflows, with the goal of making booking, record-keeping, communication, and payments simpler for the businesses using it.
+## Links
 
-We focus on software that is:
-
-- Practical
-- Easy to use
-- Built for the realities of pet grooming
-- Designed to help businesses operate more professionally
-
-## Open source
-
-We publish selected open source packages and developer tools built as part of Barkway.
-
-These projects usually come from real product needs - things we wanted to build properly for our own platform, then release in a form that is useful to other developers too. We aim to keep them practical, lightweight, and easy to integrate.
-
-## Product and company links
-
-- Website: [barkway.app](https://www.barkway.app)
-- Help docs: [barkway.app/help](https://barkway.app/help)
-- Instagram: [@barkwayapp](https://instagram.com/barkway.app)
-- Facebook: [facebook.com/barkwayapp](https://facebook.com/barkwayapp)
-
-## GitHub organisation
-
-This organisation contains Barkway product, infrastructure, and supporting repositories, along with selected public open source projects.
-
-For product information, documentation, and updates, use the links above.
+- [Website](https://www.barkway.app)
+- [Features](https://www.barkway.app/features)
+- [Pricing](https://www.barkway.app/pricing)
+- [Help centre](https://www.barkway.app/help)
+- [About us](https://www.barkway.app/about)
+- [Start a free trial](https://www.barkway.app/register)
+- [Contact](https://www.barkway.app/contact) or email [support@barkway.app](mailto:support@barkway.app)
+- [Instagram](https://www.instagram.com/barkway.app/)
+- [Facebook](https://www.facebook.com/barkway.app)
