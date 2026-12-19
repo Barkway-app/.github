@@ -1,0 +1,32 @@
+name: Gitleaks (PR)
+
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+    branches: [main]
+
+permissions:
+  contents: read
+  # gitleaks-action posts its findings as a PR comment; without this the
+  # action dies with "Resource not accessible by integration".
+  pull-requests: write
+
+concurrency:
+  group: gitleaks-pr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      # fetch-depth 0 (full history) as in the nightly Gitleaks workflow:
+      # gitleaks-action uses commit history to scan the PR's diff range.
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
+          GITLEAKS_VERSION: "8.30.1"
